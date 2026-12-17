@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T23:50:53.261Z",
+  "last_updated": "2026-12-17T05:01:12.298Z",
   "targets": [],
   "news": [
     {
@@ -16,7 +16,7 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRVhCY0pudE1BWHZxb2ZHZDB5Q0o1cF9WSi1nY0FhRG5QY2d5RFp1OW0xZzhCOFNfYTlhVmR2Q2FMS2s5TDdnZ2NMYU40b1pEblVUWXVDc04yNFVJSjJESDhFUHVqRFp5SjNTS0NUN0dwYjItRzRBZUYtUGZkU0hZeDRvVFQtel8yVzl0VW5jWFFQbjBIc1J2cGl2UExCNTREYUlEUTRILTdvTnA5Y1piUW9vYnI?oc=5",
       "date": "2026-12-15T14:56:35.000Z",
       "source": "Yahoo Sports",
-      "body": null
+      "body": "... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now."
     },
     {
       "id": "1jo6797",
@@ -27,19 +27,19 @@
       "body": null
     },
     {
+      "id": "1g4un37",
+      "title": "Monday Portal Update",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xeGhiZXVXTkw3RXNfTEVvb1VkdV8tUzRhby1ldkZ4R05zN194clUwR1plMHhYVmhZNmtxQVlRS1NIVmNqT0doX3hZRkFESVhDb0hSMVY4bzZpTEEtU2pNZWxBd3pKNU40YmJwTzE4b0liaC1YVjdMcGRR?oc=5",
+      "date": "2026-12-14T14:56:12.000Z",
+      "source": "On3",
+      "body": null
+    },
+    {
       "id": "1s8r24d",
       "title": "The Breakfast Buffet: UConn, Dedan Thomas vs. Donovan Dent, Mark Pope",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZDR5cHVqbGZZSjdOQUU1cVZKbkVybjhjd042dzVQVlp1WjRGdjlPZ3BCVkhDLWRBNnJtb0p3OVZ4bWxDMTc5eTZxeGw3R1VscnR0THd6QmtYWEh4SUdEd3R4NVJJT29EVGpuTDlMUm9EZU12b1haRFJqRURJaDBVc2ZvZ284V3FJamZIQ1psY3ZVb3NjdnNVckp5Y2FKTjZ3NHNoVmlEUTUwLVA2ZXZwNlZ4bVl3QXNPaHQ1bF9XVlV3TG8?oc=5",
       "date": "2026-12-12T01:43:00.000Z",
       "source": "247Sports",
-      "body": null
-    },
-    {
-      "id": "1sz2ijd",
-      "title": "Rounding up all the latest transfer portal news",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcVVhTjhoZklpTXVGeHNoWms0bHhkYkxhWEo5REtKNzZJY3NNbTNOZk9MWGVYd3QwSlRKVDRhUzNCX1JZbGl1cnowY1hwRWpKeWYydVdiZ3d5cFM3TGQ3TnVWbWJZNlZoN1Y2QnFaR0kzUVljRVRwUi11QjlYMGp6N0dSYVFxN2g1bjFZdTRneDU2SUt3M1ZyNTdvMVR1UQ?oc=5",
-      "date": "2026-12-07T22:37:22.000Z",
-      "source": "On3",
       "body": null
     },
     {
@@ -80,7 +80,7 @@
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOS2ZFMXdOREJQbkVzSEUzUS03dG9BZEJBNTdFNWFCYURkaW5iY0pTUXVlS01oNHc1c254SXR1dWxMZU4wYlplTHNwWXZaSi1Cd1VDY3BHU3dzMUJnQ3ZVMWZNRzRSTlhtNVhjT0lWNHBtLThLTFBJd2lTOXpYSDA3YlRJM1A0Y0Y5TFRRZUpvMVZOb1BBMVd5VV8zMjZ1T2VTcEhaQUxjMDV2M0NuRUg1OE9mcHMyR1BVSnNoYW9PdnQ3bENCNE91Q3V4UGFmNUZHMlhXQlFZemc2aExzRDY1VGxsb3g3X3R4MkNzQjZISEZ5bzNfTVQyVTBSWWo5NGRS?oc=5",
       "date": "2026-11-26T08:00:00.000Z",
       "source": "A Sea Of Blue",
-      "body": null
+      "body": "... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now."
     },
     {
       "id": "qxihy1",
@@ -112,6 +112,14 @@
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSzNKMUFXcG1KekllLTU5U2tTZUpWbTNHRWtsQy11TE1MVTM1UkNpOVJSZXI1N1l5dVk4NC1ZRDNpRDc3WUJ4M2RIQ2RwR1JxS1VJMkFtaEVIMzc5Ui1HZUlEY2VWTldXUS1oWk5CVzdUdkdKRnNhb0xOa005YWlZUWhJSnRHZXBleU96TWE3aDE3c0FkenJyYWVtMWhLMHY3WG9tUFh4WW5FTDNYOG02WWVEanFSWEVuQ3dNWTNjTWRrYnpsOHc?oc=5",
       "date": "2026-10-23T07:00:00.000Z",
       "source": "247Sports",
+      "body": null
+    },
+    {
+      "id": "vlw7r1",
+      "title": "Mark Pope pushes back on recruiting 'whiffs': 'We walked at the right time on several guys.'",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeVFReGhMVFlpN1cwal90eFh4anY4Y2FxNjlYQUhLek5CZlh0eV9OMjhXSEtHeThhc2FJQUZESjl2ODJfMUFKNFBoREhzaVJkOG93cWYwbWctMV9oY3l1MkNzYXFZTGU3Z3pUZmVjMGdBaTNLbXIzTVBEWDJ5ZEhNRFhPR1l5YUh0THlkRFYwS0VjMnB4bm91d1EzMTVyVVIySEZtXzRqTmJzNjNaNVlSMXY0T1NzSHVNM1pSWE1sMGlrZDBvMFZDMGw5QkVKM2JSSkE?oc=5",
+      "date": "2026-10-21T07:00:00.000Z",
+      "source": "On3",
       "body": null
     },
     {
@@ -219,14 +227,6 @@
       "body": null
     },
     {
-      "id": "1pkjng6",
-      "title": "Inside the brewing feud between the SEC and Kentucky over Mark Mitchell's eligibility status",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjhIRXJ3QkJhZ2tMN3BTcFFaQ3hydWdpcklVdGpHekE4eEVEQUt6dUZLN2RuNEhSZkFSVFk3TlZyTTFNMkd3RmVManVDMU1YWkFyTDl3djk5cFR4TmxKOUhYWjZxTDNfUGE4QlE1VlJKb0NEbTJoTmtkbm1JQm90aHlUMjY2cVprWEFGVXczR1l5X0dGemxGSHktSFc?oc=5",
-      "date": "2026-08-27T07:00:00.000Z",
-      "source": "CBS Sports",
-      "body": null
-    },
-    {
       "id": "111irds",
       "title": "Mark Mitchell facing transfer scrutiny from SEC, per report",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdUlnMmhBMjhpRURNNFlMYlp0dnNhTVI1UVpJWDAwbDIzZElHSlpmbUpMel83NFZwTDgzQkZfdl9WRDI4eGdnUE1nTm9ma1piYi1nWVRReU9OQzhIODI5NVR0em5yNE1LX0hiaGVVR3ZibHJqVElPdFBMdHBfdDExbWV4NThCRkh5NVYySTN0UHJJWjRTd1pwOVN0VHczMVlhb2Jr?oc=5",
@@ -256,6 +256,14 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOalBHSk9WMjR0NFJfaEZrbVpTcUtSQnV3RVJqc05rY1BqY3pEckRxUVdmdmkyVG15b21FZUtQVGJhSnhlRm1JNnB4WUhrZkpSeDhOQm1mOC1pU0syX1JCdE5hX29wMHR6d05oZUl1Mnlfa0ozR0JrazBzZE1GbjlJU184M19fcjFOWFhaTXZlUEh3ZGN3amV1SnZHWDJQcTJTVVprTnNycXBsZ3FkZ2I1YkV3NDg3NTJ2?oc=5",
       "date": "2026-08-24T07:00:00.000Z",
       "source": "Sports Illustrated",
+      "body": null
+    },
+    {
+      "id": "j9qglg",
+      "title": "Missouri star transfer Mark Mitchell has committed to Kentucky",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcW1RckZrUWpmWTJ4ZGtRdThUVWlJNFVpcUlIdjVsUU9RaGsyVjVfTWt2ZDRLMDk4d01NVGNUV1YxR1pjUFhLbGszSzZ4eXFXZm5FeEd1R2dXY0tHcnNXOGlnQnBSLUFOM2Q4TGtfR2JQTUp4RjA4S2lDbDZHdllpQzNlR1lLTUVRMGo2ZVloVU1McWdKa0Q5aXpnMkdlbVpjNUJyaUYzbnJNUUdtSE5NTGl3?oc=5",
+      "date": "2026-08-22T07:00:00.000Z",
+      "source": "On3",
       "body": null
     },
     {
@@ -296,22 +304,6 @@
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYWk0aFJKdW9odHh2dzVhdzl6MVVka3ZsaGJJMWpmbGxwUlUxODNsdEFjRjlWVmdKd3dPbmpfZVdlR2RvMW9MeE12ZXNrakxoUU56NEkyczQ1aXVxQ2EyUmtENlFMcDRtT0FUbWpNVy1hSlBIcEJjM25oNEM2aGxQWW00cFg0ZnFMSkNYYjRlUWREUjhRQWtRNUg1UGFDYXI5bUFCRmF5UnN1bFBPcWxDc0hDaGlEVER1VDZiTm9GbU5KOTJXY01JbEl0RzVXWjRkb1h3?oc=5",
       "date": "2026-08-22T07:00:00.000Z",
       "source": "Sports Illustrated",
-      "body": null
-    },
-    {
-      "id": "1x6dn2r",
-      "title": "Mark Mitchell receives injunction to get a 5th season and enter the transfer portal",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSUROZjE0OWpYMjlYLUV2RmNrUk54ZHNqQi1VZkJ3c0NwQ2hTUGVIMHZ1c0ZWREdsRGR5M2VfNElzQmpERjRzRmRVenEwTEJRUWVudS1MMlU5S2F4UERTV1VHSnRZc0I5SXl3Y0VEeF8zczhZR1MwZDJKRi1CRVFRRlVlMXNaNVVjS3JHTzBtVHN5ZHRHM3M0bXhfeVBBSmdabnlWSDF4NlUxdDlMcEZrM2VUTzdhd2VqZmJXcG9KeFdESUF0?oc=5",
-      "date": "2026-08-21T07:00:00.000Z",
-      "source": "A Sea Of Blue",
-      "body": null
-    },
-    {
-      "id": "7nb2y0",
-      "title": "Former Mizzou star Mitchell commits to Kentucky after receiving fifth season of eligibility",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQY24xSTdZWDhEUUJJUkE1OXZRMUlvZWY3Wk5xUWVyb2lPSWJYd2JmZ3FXdE1nZTgyU0N1dmJiSXlGWWdkd21ISlZreVdLZF81NW0zM0lRNkkzbGhjalR4Y00zN1F3dW1lWEplUTk5VjU1dnllLWViNEtjSGpPdGRjYU5DWEM0SEh4V1FURHFoY2hNYXNVYXVBVENjVVdpVDR6TEVJMG9USmpCRnNZM202cmE1WlpJUHd5MVdpSHpIM2V2Zm83UlhnOERwc3BkR1BobzRSY1hhXzBzbjVKaWtRcldDMUJVZzJRQndYRFdhTV9Qb0ljeEpNX09pM21ZSUF6WXN1ei14Tnpaa1JfVVg4emhFOVl3ak0yMThlLU9LU2tWU1ZsaGZnZlczUFlTUDQ?oc=5",
-      "date": "2026-08-21T07:00:00.000Z",
-      "source": "Columbia Missourian",
       "body": null
     },
     {
@@ -400,6 +392,14 @@
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQY0Q5czBjMmg1Y1hQQVJaTmdUMThjWFVFdUc1NG1uZEEtS0trZ1BDUmw1ekN4VXk4dlVVSzZEczZyYW9Rb2NZWEc3LWpUYjYtSXRxZWk5SVltUHpBTFdTU2FhVlptVmZUM3JQT1ZDN3R4YzJTYkhUNzFmUHkzYTItclcydl9IQWp5NzdkbjhWaF82Wmx0V0V5MUtoSVZJXzNWX1FlR1BvQ3dhVEw0QWNfaU9rZTBvWkgxT2tkOEh4ejdSRWNTNkJNd0tqVTJCZw?oc=5",
       "date": "2026-08-10T07:00:00.000Z",
       "source": "Wildcat Blue Nation",
+      "body": null
+    },
+    {
+      "id": "ug0asz",
+      "title": "2025 Kentucky Wildcats Football Transfers",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVjZTRTlmS2RXcVMwdmxYUElYSVBiNUdEc3V3YkxsS1M0T2ppTC14QWtqQTFVQ2hyWkl0b2NRbWdzdno4TkZrR0hSMDBrSTlvelB5cHNUMWlZTFNtSzhVbThBRW5GY1BmUEZoNDIzZ0loaE9CUVRydWtCNTJHd0dRV21B?oc=5",
+      "date": "2026-08-07T19:33:29.000Z",
+      "source": "On3",
       "body": null
     }
   ]
