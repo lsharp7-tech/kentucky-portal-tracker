@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T22:40:08.652Z",
+  "last_updated": "2026-12-24T05:19:19.190Z",
   "targets": [],
   "news": [
     {
@@ -16,6 +16,14 @@
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc1hMeHY5SHljT1EtQnZLbVg5eE1ROEpJaTg3MC1ydVNGN1QxV05WbEJiQmpEdXFucGpuUVZ2Rk5TejZmU3g3andseGduaVYtU0lZS0JycWhCZE5saG1Dcy1ZQXNYNHJQZXY3VE96c196bzZtd3p2R01KcGNvN0xQZGNyMUtmN29BQjZ3b0MtM08tb3c?oc=5",
       "date": "2026-12-23T13:33:44.000Z",
       "source": "247Sports",
+      "body": null
+    },
+    {
+      "id": "1owmmm7",
+      "title": "NCAA Memo on Protect College Sports Act makes Upcoming Transfer Portal a BIG One",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNEZ1Tkp1TDkyYUtfQkt5aFROWEVaRWxodU1wQ1NkNWZETG1vNU1PUmsyamdxMkRDalFEaHcwTW5KRUdLbFZfc2h0MnBzU0NZNl9UdlhLRlZERFZwZW92UUFoTDlLQi00M3h0TzFyV292UmdaNGVuZ25UZFRVLW81alNEUVdYNE1CMF94Y2VvcVR4SEpaaEk4c25zMGxteF9CNWpJQzRucG9ra1lDUW1YcVhfQWVreTFLN0JTWE9KLXZOaDhxN2ZMdTB3?oc=5",
+      "date": "2026-12-23T00:07:27.000Z",
+      "source": "On3",
       "body": null
     },
     {
@@ -59,14 +67,6 @@
       "body": null
     },
     {
-      "id": "uc435i",
-      "title": "Kentucky Kicker to Enter the Transfer Portal",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTnZRWnhaODV5c2E4cGdfblktUkFybGVrS1U4cE9WQWxqYVYwenBTNUxXdExDandsRTNTWWFBc3VfX2NydTMwTllPOXQzc1Y1MWRZaEdDZ0w2Z2lOd1JyZWp5UmlEb29QcnlDX3ZSSS0wTG5fOGNpOFhMV1RXaFE4Yi1EdnZYSGNyU2ktcEEwTjVlamVfeHVkR3NR?oc=5",
-      "date": "2026-12-01T08:00:00.000Z",
-      "source": "On3",
-      "body": null
-    },
-    {
       "id": "1ksr3ew",
       "title": "Looking at some of Mark Pope's misses in the transfer portal will frustrate Big Blue Nation",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWTVvMFZ0MU1FT0ZjWkJ0UTV6Yld2S0NzNnV4Q2hWejhXMlViT3RhV1NSUlpXQXNJT3Fad0xoSVBnZkNZWDdYUllJd0pXMkZBd1JvQmhUc3BIUGRBWGxJUEd0di1PenJVMjlWY1RrbDRGWll5QmdHU3BETDYyS2dsWGNaN3cyWWJJRmxLdzl6djZJOUs1MzFkbHFlV0xtRVlVZVhLQlZZaklmS3lnRjREcnBtNWFpX0Y1QjZqV21jaU9JMkNCM2pJMnEtbE9kSW45N3RtU0VsMmE3Nk9F?oc=5",
@@ -83,20 +83,20 @@
       "body": null
     },
     {
-      "id": "1gfyc79",
-      "title": "Kentucky basketball falls to Wichita State 73-71 in overtime",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZW1RMkQ5eXJyazlTWEl4Q25rZ2tGX1lPZ2NFSWRRZ3hrLUV1WWNpR1FtUXc0OXEwUHp1QjFlcHA2QThqZFF2OTV4a1hETkFxWTZEeEV1WWQxTldoZFdvRkV6LUd3TTFiYnNqWEYxWVRiT051dGFuZGxrUlVxNElOdzhybTFZQmFFU1NXWFJpUkh1UHRGYjYtaU9TSXdoUWdfZGlLaDZiYTlwTmNycUtFLXRCTEtGdw?oc=5",
-      "date": "2026-11-27T08:00:00.000Z",
-      "source": "247Sports",
-      "body": null
-    },
-    {
       "id": "dzktig",
       "title": "Former Kentucky Basketball players find success elsewhere, as Mark Pope’s new-look roster searches for answers",
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOS2ZFMXdOREJQbkVzSEUzUS03dG9BZEJBNTdFNWFCYURkaW5iY0pTUXVlS01oNHc1c254SXR1dWxMZU4wYlplTHNwWXZaSi1Cd1VDY3BHU3dzMUJnQ3ZVMWZNRzRSTlhtNVhjT0lWNHBtLThLTFBJd2lTOXpYSDA3YlRJM1A0Y0Y5TFRRZUpvMVZOb1BBMVd5VV8zMjZ1T2VTcEhaQUxjMDV2M0NuRUg1OE9mcHMyR1BVSnNoYW9PdnQ3bENCNE91Q3V4UGFmNUZHMlhXQlFZemc2aExzRDY1VGxsb3g3X3R4MkNzQjZISEZ5bzNfTVQyVTBSWWo5NGRS?oc=5",
       "date": "2026-11-26T08:00:00.000Z",
       "source": "A Sea Of Blue",
       "body": "... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now."
+    },
+    {
+      "id": "10vmsei",
+      "title": "Mark Pope shares the latest on Jerone Morton and Trent Noah",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTWJtSjNPdkhXaVZRdlFJNFFCY0N1bG1NbmVna3NhYUt5dE00ZVFBMzlkTVNnemxEd21zUUxUT21lTkRDMGJ5OGdSV1RfcTFCc3c2MldyMzM1RU5BdWZYb2t5MHprNFpBaC1ubVpNVzdtSEZobTJYNURqUUZIaFpsOG9kaFZUUGxtVWN0aFBhSU93MjVyZ05lMHZKb05ocEU0VlRfTHpwVjVHcEJobEE?oc=5",
+      "date": "2026-11-25T08:00:00.000Z",
+      "source": "On3",
+      "body": null
     },
     {
       "id": "qxihy1",
@@ -111,14 +111,6 @@
       "title": "Mark Pope pressed on Kentucky standard following Indiana loss",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd25EcUV5X3NSQWV3blBrVkRJTGdFMjNyYjVmR1ZyNmJPSHBZVmRpa2hQQ2l1Z2hDMkthdU9URzZnaHludGRFa1YxcHlfRjNxQkxjTEFWVThSY0FFU0s0UzlUU2doOHQ5TkJUYlA1Y2FsSHdEVzduaDk2UTVCdnRhekI5QkZaYmZSSzc2TUN5SFIwNzRPMDBKMl9zRXNMUlVpeEtPaDhJazEwTVg4cW1odTNuYnFMYms?oc=5",
       "date": "2026-11-21T08:00:00.000Z",
-      "source": "247Sports",
-      "body": null
-    },
-    {
-      "id": "1xzlcnd",
-      "title": "Rival reaction: Kentucky head coach Mark Pope talks loss to IU",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUEFfNlVTQk92NnctaXA1YVZCd21hMVVESFpYbXBTWHlOME42NUN3WGlvZUNTTUJINzBod3J0Qlp5bHllQWMtTVZfd2xiWmYyWnljdlRWRk53NlltODR6bUFmc28zcF9FelBQRmxfcWtfc20tYTgtd3B3cXUyZ1pyVld6WkU2SF9BTWNwVVRBTHczX0V1akR5VDV5NF9iSDdwVkVUTnZzUzVKTmZsYlFJYnhmcVM1SUZxX0Rn?oc=5",
-      "date": "2026-11-20T08:00:00.000Z",
       "source": "247Sports",
       "body": null
     },
@@ -307,19 +299,19 @@
       "body": null
     },
     {
-      "id": "zmbln4",
-      "title": "Mark Pope shares not-so-subtle response to losing Mark Mitchell",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaEJaS2QybW1PLUFocHJhS21kRTlGeFNienV2YWtuMjFEWkU0VnV6LVdhTU5KMGZjYmZpRS1Rajk3RjJZSHFmbWVyT2taR0M0TTlzUjM0NE4zbTdNT05VcHZxbk9mdHRCUUd1d2hPb2ZaYmJHOW83Ri1jaUU4QXFKMXY0MzVFREkxWmRaSkVWMGJRVmZZY1NxMEtRODlBeDZBcDZidU9yWWdjbE1McE9KanpTTQ?oc=5",
-      "date": "2026-08-31T07:00:00.000Z",
-      "source": "On3",
-      "body": null
-    },
-    {
       "id": "7n7jro",
       "title": "Kentucky basketball news: Wildcats miss out on star Missouri transfer after 180",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTHhPeEozMlVLSHpma1lCZl93U3ptdjVOSlQ1ai0tM1VST2tKd0pJRUpOcHYzQjNpYlVobmJqSDh5dU9qYm9BYmp4Wk9wQnFWRWx2WVlEY1Rsb1FfMlhLeTd1cFRkbHBFS2hBRk5TYzRIZk10emRqUEhoY2YzcEJBZEUzQWpIRllpUDdDeC0yRTc?oc=5",
       "date": "2026-08-31T07:00:00.000Z",
       "source": "Yahoo Sports",
+      "body": null
+    },
+    {
+      "id": "zmbln4",
+      "title": "Mark Pope shares not-so-subtle response to losing Mark Mitchell",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaEJaS2QybW1PLUFocHJhS21kRTlGeFNienV2YWtuMjFEWkU0VnV6LVdhTU5KMGZjYmZpRS1Rajk3RjJZSHFmbWVyT2taR0M0TTlzUjM0NE4zbTdNT05VcHZxbk9mdHRCUUd1d2hPb2ZaYmJHOW83Ri1jaUU4QXFKMXY0MzVFREkxWmRaSkVWMGJRVmZZY1NxMEtRODlBeDZBcDZidU9yWWdjbE1McE9KanpTTQ?oc=5",
+      "date": "2026-08-31T07:00:00.000Z",
+      "source": "On3",
       "body": null
     },
     {
@@ -335,6 +327,14 @@
       "title": "Kentucky’s Roster Is Loaded After Mark Mitchell Addition. Can Mark Pope Deliver?",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNHdEWjh0VUJRb0dBZ3hiY0ZwS1NlcUI4V2x5WlNCeXFkZlJSM01yeGhXWWk4bk1EMGJ2bzFZRktCZC1xQXNZZnVWWUpoSy1Fb0Z5QktjNUhpRlVJdVhJMjZPczBtZ0NQMkxzYmhtcVEtWkdHT3gzSUtKeGFPVG1KWmJmMVJ1YkRmbmJmRUVJQXZaS2JvMU5zUFVBd2tBa3NZdi1BTGJ2N2RLNDBJMnRtWTE0OTA?oc=5",
       "date": "2026-08-25T07:00:00.000Z",
+      "source": "Sports Illustrated",
+      "body": null
+    },
+    {
+      "id": "bgys52",
+      "title": "Did Mark Pope and Kentucky end up landing the two best transfers?",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOalBHSk9WMjR0NFJfaEZrbVpTcUtSQnV3RVJqc05rY1BqY3pEckRxUVdmdmkyVG15b21FZUtQVGJhSnhlRm1JNnB4WUhrZkpSeDhOQm1mOC1pU0syX1JCdE5hX29wMHR6d05oZUl1Mnlfa0ozR0JrazBzZE1GbjlJU184M19fcjFOWFhaTXZlUEh3ZGN3amV1SnZHWDJQcTJTVVprTnNycXBsZ3FkZ2I1YkV3NDg3NTJ2?oc=5",
+      "date": "2026-08-24T07:00:00.000Z",
       "source": "Sports Illustrated",
       "body": null
     },
@@ -379,11 +379,11 @@
       "body": null
     },
     {
-      "id": "1i0opfy",
-      "title": "Mark Mitchell has been granted a TRO: What does this mean for Mark Pope and Kentucky?",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDZLUm83aS1Pc1FNVW5TRzd3WUtuNnNHWlQtQ3lFbWNaMHd4aU56WlhsaENDV3F6bW10c21RT1N4TXc1Xzh6MGZNbDItT1dFWVh0VThrMW1Ka2pTank3ekRadVNJZ3Y3cEp2UHY2N3diWUd4Vm5yQ3NyZWVwUmFISzFlemhUZw?oc=5",
+      "id": "15k5nac",
+      "title": "Kentucky judge rules in favor of Mark Mitchell, who is now free to transfer",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNGtCUzRvWjFOZ0N5bFVIS0ladUUwTUVaMVQwekk2aDN3c2xXOXlFU3VkeGhoX1RjTTV2V3ZfUHQ2UnY1d3c0MnZvdHBmUGRkc0RfZmg2VG9oazRha2xCVlVxblFTblBUd3lJaWNyeVlVVVIyZktDLTBCUXpoQmNlOXZyOXZEWHJpNEQ5V090V1FBaHAwMlFyVzlnUdIBmwFBVV95cUxPU1dKU2gxd2ZiNHVtOTc0SXdkSmxyN2VwdWswNVZILVE4c1hTdENqdFMxXzhNZUdTYTdaS1lsZnoyU2cwS0dtdFhrOVdLZGRnLTF4X0xKaS16dXdYRTFGekFZWmI3MHZkWmh6cGZOX1JRWW5wZzlvNXNMR2pjeWFQaFEzZXNNQUFDN2JIVnpPbUZ1aTdzdVhmYVVVYw?oc=5",
       "date": "2026-08-21T07:00:00.000Z",
-      "source": "Yahoo Sports",
+      "source": "Lexington Herald Leader",
       "body": null
     },
     {
