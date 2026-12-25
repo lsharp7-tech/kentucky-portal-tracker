@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T22:34:59.522Z",
+  "last_updated": "2026-12-25T05:01:43.719Z",
   "targets": [],
   "news": [
     {
@@ -8,15 +8,7 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNUhPai01U0VwN2ZNSVBIeU53XzVnRlgyX29PdUR2M0REZC1WLWFfTXhidExqWGVZN2ktamk1dlVUVE1yZkpKWjNfZHUwS3pxdGtnTjlQRDh6bHZjMlplZ3dHcWlWR1dINk9qQU16dFJBREE0bXdEOXN4VGUwNXhPQ3cwYXhaYUt5bGhTWGJUb2NjY0d3VWQw?oc=5",
       "date": "2026-12-24T12:55:00.000Z",
       "source": "A Sea Of Blue",
-      "body": null
-    },
-    {
-      "id": "1g2nfk4",
-      "title": "Former Kentucky defensive lineman Kendrick Gilbert will enter transfer portal",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb01VckR2OU53MzNRN1c1OTYwUWU0eUpCNDVtSUVxSzM2YnpYdVFSeE0xclZvdlVFQ3kwaGpOMmtTcTZIbktuTEdrcUZzZHVCeHpad0JSMmtXaTh6bmo0UTQxQnhYamtUb0xIVEFYVklabnVDcnVMd1BmMTJKQlp1WnAwNEdiNE5rSHVHVFlScUk1ZmNaWGhXMUlfT0g0ZW90eUZxQQ?oc=5",
-      "date": "2026-12-23T18:37:44.000Z",
-      "source": "On3",
-      "body": null
+      "body": "... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now."
     },
     {
       "id": "1okpb9b",
@@ -24,14 +16,6 @@
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc1hMeHY5SHljT1EtQnZLbVg5eE1ROEpJaTg3MC1ydVNGN1QxV05WbEJiQmpEdXFucGpuUVZ2Rk5TejZmU3g3andseGduaVYtU0lZS0JycWhCZE5saG1Dcy1ZQXNYNHJQZXY3VE96c196bzZtd3p2R01KcGNvN0xQZGNyMUtmN29BQjZ3b0MtM08tb3c?oc=5",
       "date": "2026-12-23T13:33:44.000Z",
       "source": "247Sports",
-      "body": null
-    },
-    {
-      "id": "1owmmm7",
-      "title": "NCAA Memo on Protect College Sports Act makes Upcoming Transfer Portal a BIG One",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNEZ1Tkp1TDkyYUtfQkt5aFROWEVaRWxodU1wQ1NkNWZETG1vNU1PUmsyamdxMkRDalFEaHcwTW5KRUdLbFZfc2h0MnBzU0NZNl9UdlhLRlZERFZwZW92UUFoTDlLQi00M3h0TzFyV292UmdaNGVuZ25UZFRVLW81alNEUVdYNE1CMF94Y2VvcVR4SEpaaEk4c25zMGxteF9CNWpJQzRucG9ra1lDUW1YcVhfQWVreTFLN0JTWE9KLXZOaDhxN2ZMdTB3?oc=5",
-      "date": "2026-12-23T00:07:27.000Z",
-      "source": "On3",
       "body": null
     },
     {
@@ -43,12 +27,20 @@
       "body": null
     },
     {
+      "id": "1manoq",
+      "title": "Amid college basketball’s changing landscape, Kentucky-Louisville still holds weight",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMXQ1c2JTeTNqVHRvVDgzOElodHByRkwxWXB6YWViOTBVZWRjQlBubWtyUFEtRlA2Q1dVWkl5RndLZ1pqZmh5VGNISFFQNC0tcGtVYnRaenNjZEJ0bTZVNklqM3MwWmluWFJtVk0xdmdlaUhFSFBleTNIcDBMd29XaV9xd3o3ZFpmMEFDekhiVFN4VGh1SDAzT2cwc9IBmwFBVV95cUxNcldMMmE4eFVPNTJKVEk2eVJhcmZtSWZrUUpCYnhMck9xNkE5Rm9GbUFicnd5MnUxT3RmZXBrbzBtOXBqM29RY1dpcnFTelFKdGhHRUI2RzZTQVRpVmlielpjM092bUtTdlNVLUJ0eTVvZE90dGZOdF9tWjY0OWNla1NjREFQVVlMSlJScDBZbXBwblJIT3NhQVotTQ?oc=5",
+      "date": "2026-12-11T08:00:00.000Z",
+      "source": "Lexington Herald Leader",
+      "body": null
+    },
+    {
       "id": "1aqq5el",
       "title": "Nasir Addison leaving Kentucky to enter the transfer portal",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPekFGN1lPNUlIdm50SG9odF9KV3g2bUNsdmhlanhZYzJYREIyMUtBYkYwOFdMYmZnVEstanZBZlBOWWt2NGd5Rlp0WFhFQTRRS2NiTklDb1BOZEZycWh1MnZNYU8tMUNoM2FNRnNPUnZUM185YWQ2NlNqTkJlbUoyY2stVWFfTWd6d2hUdDRlRkFTdDRVRXlEUVFtZw?oc=5",
       "date": "2026-12-10T08:00:00.000Z",
       "source": "A Sea Of Blue",
-      "body": null
+      "body": "... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now."
     },
     {
       "id": "y0bpqo",
@@ -91,6 +83,14 @@
       "body": null
     },
     {
+      "id": "dzktig",
+      "title": "Former Kentucky Basketball players find success elsewhere, as Mark Pope’s new-look roster searches for answers",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOS2ZFMXdOREJQbkVzSEUzUS03dG9BZEJBNTdFNWFCYURkaW5iY0pTUXVlS01oNHc1c254SXR1dWxMZU4wYlplTHNwWXZaSi1Cd1VDY3BHU3dzMUJnQ3ZVMWZNRzRSTlhtNVhjT0lWNHBtLThLTFBJd2lTOXpYSDA3YlRJM1A0Y0Y5TFRRZUpvMVZOb1BBMVd5VV8zMjZ1T2VTcEhaQUxjMDV2M0NuRUg1OE9mcHMyR1BVSnNoYW9PdnQ3bENCNE91Q3V4UGFmNUZHMlhXQlFZemc2aExzRDY1VGxsb3g3X3R4MkNzQjZISEZ5bzNfTVQyVTBSWWo5NGRS?oc=5",
+      "date": "2026-11-26T08:00:00.000Z",
+      "source": "A Sea Of Blue",
+      "body": "... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now."
+    },
+    {
       "id": "1lger9n",
       "title": "Former Kentucky Basketball players find success elsewhere, as Mark Pope’s new-look roster searches for answers",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZlVLa2tqTE0zRm9hcTVEaF9RMkhpRFl5dU5YX1dvWjBqZ2JHTENTX3dBM21ybkgxcnhmVXl4YllsNXM2bTJjTWZZY2hLOHdvM1R4QlNIVUdsMjZ5YktNeWtpbEVNZUNnV2pkT0tObkh4N040czNqbm5rUzFDX0ZOdDlJWVdYM3N4SVZzT2J5VVd3SklQbVBrX3JaRWZNaE5JR3g3ZFFYSmxnTU1WYTl1SWZhSVR4UQ?oc=5",
@@ -99,12 +99,12 @@
       "body": null
     },
     {
-      "id": "dzktig",
-      "title": "Former Kentucky Basketball players find success elsewhere, as Mark Pope’s new-look roster searches for answers",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOS2ZFMXdOREJQbkVzSEUzUS03dG9BZEJBNTdFNWFCYURkaW5iY0pTUXVlS01oNHc1c254SXR1dWxMZU4wYlplTHNwWXZaSi1Cd1VDY3BHU3dzMUJnQ3ZVMWZNRzRSTlhtNVhjT0lWNHBtLThLTFBJd2lTOXpYSDA3YlRJM1A0Y0Y5TFRRZUpvMVZOb1BBMVd5VV8zMjZ1T2VTcEhaQUxjMDV2M0NuRUg1OE9mcHMyR1BVSnNoYW9PdnQ3bENCNE91Q3V4UGFmNUZHMlhXQlFZemc2aExzRDY1VGxsb3g3X3R4MkNzQjZISEZ5bzNfTVQyVTBSWWo5NGRS?oc=5",
-      "date": "2026-11-26T08:00:00.000Z",
-      "source": "A Sea Of Blue",
-      "body": "... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now."
+      "id": "10vmsei",
+      "title": "Mark Pope shares the latest on Jerone Morton and Trent Noah",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTWJtSjNPdkhXaVZRdlFJNFFCY0N1bG1NbmVna3NhYUt5dE00ZVFBMzlkTVNnemxEd21zUUxUT21lTkRDMGJ5OGdSV1RfcTFCc3c2MldyMzM1RU5BdWZYb2t5MHprNFpBaC1ubVpNVzdtSEZobTJYNURqUUZIaFpsOG9kaFZUUGxtVWN0aFBhSU93MjVyZ05lMHZKb05ocEU0VlRfTHpwVjVHcEJobEE?oc=5",
+      "date": "2026-11-25T08:00:00.000Z",
+      "source": "On3",
+      "body": null
     },
     {
       "id": "qxihy1",
@@ -131,6 +131,14 @@
       "body": null
     },
     {
+      "id": "l9rp9y",
+      "title": "Can Kentucky basketball recover from its own November mid-term crisis?",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSmRSTDRlaGFIWjh3REgzaFhva2NiRENSNFRhX1VrT2hZeTMySFNBVEhObEp6MmJzZDI4UWpjOVZFQWdpR1NBU0gtMi1tWVFOR1Q3RWN4WEZ4SWd2cnQ0Q0dOWkZRdTBHX2lwRFhzTDQtaDZpZWZWVy1KQkJqWlN2QUt6VWVsUndHVXBYVXhvaw?oc=5",
+      "date": "2026-11-11T08:00:00.000Z",
+      "source": "247Sports",
+      "body": null
+    },
+    {
       "id": "4ulxwo",
       "title": "Pope repeatedly emphasizes ‘learning group’ after Champions Classic blowout",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbDF5cHkyTF9UX0xmaU02Z24yd244cWRJbWthWG5fdURJQmVDbnZRczFDZ3R5N1dGX0NwMThtMXNjU090QWk0Q2hrSHd0RUVIdFppTUdCaWpmWnczOWcwOUJoWlNjWkV2UWNBc2hMcVh5RlF5bnhmRUxxX3Z6SXBadmJEQThZMExKRE1aR1paT1U5ZVZZLTI1Y2xLQ1RUa3ZjelB0dllYRzVTcmw0LUZCeW1ocWpuZHVRNF8wcA?oc=5",
@@ -144,14 +152,6 @@
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaG9iU2l5c2k4WEJKQmRFbmVjQThrdTZDWmNnME1XaDJ5OXY3MFVOaU4yb2JyNV9RQVg1OWhpTFVUSGV5UDNIcHNQWXczZG54TXJXQUstRUd0V0ZEam4zMDd4M09XblJpQWtEUGMtdW5IZ09USWJKRmRhMGZQYzNBNHZKR1ZPbzFac21zXy1sdw?oc=5",
       "date": "2026-11-04T08:00:00.000Z",
       "source": "247Sports",
-      "body": null
-    },
-    {
-      "id": "1t0tw6j",
-      "title": "Milan Momcilovic led Kentucky in shots during the preseason, but Mark Pope wants even more looks",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeTVMN2J5WGFleWE2MkY0ampCY0Jrc2pHNW53WmVmd19VM0pCVEVkNExuNjJieURRc3R3TFdyVmwtWC0xcENPWlhQZ21ubW1HZHpRRzctcXNHNG9wb2lLN0c4UUowY0ZHLXpGUU5VVzBKbDQ4RlluMG1jUVpFSng5VEJpeUJiTFlBV20zSWNqeHFuMmhUY1hHQzhUd05sSzlYM0tueE80X1pfLURPSjR4dTF3cU1UcVdIdE9xT0VlVTZoTmcxNHN2X2N2b1pENlZUcURLeA?oc=5",
-      "date": "2026-11-01T07:00:00.000Z",
-      "source": "On3",
       "body": null
     },
     {
@@ -171,19 +171,19 @@
       "body": null
     },
     {
-      "id": "19q6saa",
-      "title": "Mark Pope: Kentucky has 'relatively modest roster (cost) among the top tier'",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeHpGZXJHaWxMeE9va3Q1WXFvdVl3NldtdFE3ZWlOUzlrNk1qM2hJQXVjcTNCMXg3N1hUcl95Wllod2dzalNfRnpkb0lvdWdfaWNBb0IwbW81WGFCNWx5WkdOMHVGN3NfRDN0UlI0MThNam4yd1doeDdFRUZFeGtwSlphUHRYZm9UZ2dteUZiMk1zUmYwVzkxWFJoSE52d0pNSHRsaXd1NF84MFQxUHllTmdZV2dBYUxqOExSVWtn?oc=5",
-      "date": "2026-10-20T07:00:00.000Z",
-      "source": "On3",
-      "body": null
-    },
-    {
       "id": "4waj24",
       "title": "Previewing the Kentucky Wildcats Men’s Basketball program. Mark Pope tries to calm rough waters.",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbnlDNVE4Ri0xZ3B2Y195SVhYZEZFd2pQbVdNVXg2SG12OHZUZ3lGeEJFX2V4dF9QWkJCLWZwSU9qUWEyQkJ5U2pVLUdOblJSLUE3X0tONnNBeGlZTFZ5eW1zXzFVekcySldpZmF4TUVvQXZ5azdrUTFrYjJzTk5YMEpJeXZFNEVRemdTOUxHS21pYVUtb0tXSWkxTmx0bFQ3cWd4dmpXcjVFM0k?oc=5",
       "date": "2026-10-20T07:00:00.000Z",
       "source": "Rock M Nation",
+      "body": null
+    },
+    {
+      "id": "19q6saa",
+      "title": "Mark Pope: Kentucky has 'relatively modest roster (cost) among the top tier'",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeHpGZXJHaWxMeE9va3Q1WXFvdVl3NldtdFE3ZWlOUzlrNk1qM2hJQXVjcTNCMXg3N1hUcl95Wllod2dzalNfRnpkb0lvdWdfaWNBb0IwbW81WGFCNWx5WkdOMHVGN3NfRDN0UlI0MThNam4yd1doeDdFRUZFeGtwSlphUHRYZm9UZ2dteUZiMk1zUmYwVzkxWFJoSE52d0pNSHRsaXd1NF84MFQxUHllTmdZV2dBYUxqOExSVWtn?oc=5",
+      "date": "2026-10-20T07:00:00.000Z",
+      "source": "On3",
       "body": null
     },
     {
@@ -203,14 +203,6 @@
       "body": null
     },
     {
-      "id": "19hxldy",
-      "title": "Mark Pope expects Alex Wilkins to look like college basketball's best player (sometimes)",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ0l4WGtqaDZNTlQ3engyRlFKdXlXZlVVY21sXzZ4eldLQjdFOTJ2SVBqZ0NGNlpqUUFWVnptVmllVUJ0ejJfUU84Y01SQmM2Z1VObEZxclAwUTdRWHZGMWtOWUNxYklaaktna0dlWnNUMFRYeDJkc0dlMk9vQllmdko0b2J5UWhGU1QyLTZGbTZIUjgxQm5FSkJsQnZITVUtbkRnYU85WlhrclFZeFpsSnBvTWZ2bURBREp5U1ZpeDJFVktSVmJwVzdYakYzWEVo?oc=5",
-      "date": "2026-10-14T07:00:00.000Z",
-      "source": "On3",
-      "body": null
-    },
-    {
       "id": "174d0bi",
       "title": "Mark Pope on Alfred Aboya: ‘One of the best people in the business’",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeEFYNDR6TVAzd2VQd0NXV0E5OHlLRHg0ZXhZQkhyV1ZnNjREMnA0SHcwVEY3UEhibXlOR1ZsWG9MXzVmTTVyQVpTSDhJN1RXYWVSbzBUT2NfelFTYWxDeEU1enoyRnJfSFRXbDBhNlFTVzROREFxM1VsejBtNEFWWEU4R09jb1NFWGRLU083RWRhU3N0TFhaWE5zR3Fydm01NGpzblhKM2dQSlE?oc=5",
@@ -224,14 +216,6 @@
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNc0NVTHNSeHE0ZWlTczEwcHROMWY4bVNJTHFtSFM2NXBFNGhBY2Q2Q2FKZnkyRWhoTERVQmdtVEk1V1kzdWpmeDFWNDRHd1huNDRPTVJwN3pKYU9fdE16REV4NDdYb0lEejRtSUNnVUhxSzFPNkxaNTVhT1UxMFZqQXdqOEhaUTExM2IwTkxkZDcxcUszQUUxMWdlRjJyb1VHd0hKQ0NhSThvcTdZNGVYX2NMRU5pbTRzTXJDejZSMFF0NUhGNFlJSE44b0FwaVdmLUZRNU5FMFVPbUZ2ekhhZk9DQQ?oc=5",
       "date": "2026-10-13T07:00:00.000Z",
       "source": "On3",
-      "body": null
-    },
-    {
-      "id": "1qsy2jg",
-      "title": "Mark Pope describes himself as a ‘decision-maker’s coach’",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNblVDV1VWMk15QUpSREFoRERQNXB4M3VJcVNwTlJ0SmVEVGhXUUVIR3BZWlAtVXVUbURMUWVTVDVvcDJXSy1YRTl6WVdCTEJIVXNBM3JmeGZ0bUtDaEZSOVVSS09WMGVfRDhFX29reDY4TktOSjl6UEttaWVJZDVjZy1OVGFmRWZQNkpySFU5VFRKXzQ0UmVZUUlCaTFXWTE3QXpLLUJSTlR1bUZoYmg2dkNwWVZRZG02c2dvdjlnakdiQmRFMmpIYXZR?oc=5",
-      "date": "2026-09-30T07:00:00.000Z",
-      "source": "247Sports",
       "body": null
     },
     {
@@ -251,19 +235,19 @@
       "body": null
     },
     {
+      "id": "1qsy2jg",
+      "title": "Mark Pope describes himself as a ‘decision-maker’s coach’",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNblVDV1VWMk15QUpSREFoRERQNXB4M3VJcVNwTlJ0SmVEVGhXUUVIR3BZWlAtVXVUbURMUWVTVDVvcDJXSy1YRTl6WVdCTEJIVXNBM3JmeGZ0bUtDaEZSOVVSS09WMGVfRDhFX29reDY4TktOSjl6UEttaWVJZDVjZy1OVGFmRWZQNkpySFU5VFRKXzQ0UmVZUUlCaTFXWTE3QXpLLUJSTlR1bUZoYmg2dkNwWVZRZG02c2dvdjlnakdiQmRFMmpIYXZR?oc=5",
+      "date": "2026-09-30T07:00:00.000Z",
+      "source": "247Sports",
+      "body": null
+    },
+    {
       "id": "1vi0le7",
       "title": "Louisville basketball transfers: Where ex-Cards are playing in 2026-27 - The Courier-Journal",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQeXVGSXhhQnZPZ2dTcGJTMUJwOWJiNlliVmZTMVhUeVU0cEZsVjFtVFZqM1pxZE1ZMzVzby0zdG5NVWhqdnZLMk03YlJYMmt6c0ZHQ3JyZk1xX1dxNUpNNzMxZEkwQXZTOEJ3TFZ6Q0FPQTB6YmhVTnEtTFV4TjVpdlR4cVlnWjBGbVNPemVHbmhMWmdDb1lXaXh0STFwY0dMZnBHTFBuUWtaWDVqVmlWdWpRaktFaTFiT3hOWHl6LURVQXFQVTdNY2JUT09aUW9lNmRBdjJFUVl2dm9kS3QxMlNIWVN5dVk3bmp2Q0dYdVE?oc=5",
       "date": "2026-09-29T07:00:00.000Z",
       "source": "The Courier-Journal",
-      "body": null
-    },
-    {
-      "id": "110z1fq",
-      "title": "One Kentucky forwards athleticism will surprise BBN this season",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOTdOZUhtRDFpYTgyeFkxajc0UjNLUm96Qkl4cEhMZnBnb1Z4Q2VaRmR6alFPaU8wXzZkOU5pNWZOM0lXQnRjRDZHLVAtLXE2TjFhSVBnZlRXWmpOYm5NZHhESVg4MWNKWEo2QjNLbV9JVGZMd0pXaEpNR1EtQi1zUElEY0FPMWdxeGE1YUhLN0pFZFp2QlE?oc=5",
-      "date": "2026-09-24T07:00:00.000Z",
-      "source": "Yahoo Sports",
       "body": null
     },
     {
@@ -347,6 +331,14 @@
       "body": null
     },
     {
+      "id": "bgys52",
+      "title": "Did Mark Pope and Kentucky end up landing the two best transfers?",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOalBHSk9WMjR0NFJfaEZrbVpTcUtSQnV3RVJqc05rY1BqY3pEckRxUVdmdmkyVG15b21FZUtQVGJhSnhlRm1JNnB4WUhrZkpSeDhOQm1mOC1pU0syX1JCdE5hX29wMHR6d05oZUl1Mnlfa0ozR0JrazBzZE1GbjlJU184M19fcjFOWFhaTXZlUEh3ZGN3amV1SnZHWDJQcTJTVVprTnNycXBsZ3FkZ2I1YkV3NDg3NTJ2?oc=5",
+      "date": "2026-08-24T07:00:00.000Z",
+      "source": "Sports Illustrated",
+      "body": null
+    },
+    {
       "id": "iob8h9",
       "title": "Updated Kentucky Basketball starting 5 after landing standout transfer Mark Mitchell",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUnR1WG5SYzFhTnRWcWs5aWJuT3dVckJDMjBiOEFOUmRGYkEtZjJyOVF2aEdjRGVzRUZnd2lIcFVkM1pPY2d1alY2Q0pOTWk4c0dOTXRpTHlwTTNWOVJPb3ctbGxtbFpvM1ZtbjlBNmpoaklvUzktNXliMXpCS1UyUmJvQzFMOUItMlRhWHEzSHQ?oc=5",
@@ -387,19 +379,27 @@
       "body": null
     },
     {
-      "id": "1x6dn2r",
-      "title": "Mark Mitchell receives injunction to get a 5th season and enter the transfer portal",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSUROZjE0OWpYMjlYLUV2RmNrUk54ZHNqQi1VZkJ3c0NwQ2hTUGVIMHZ1c0ZWREdsRGR5M2VfNElzQmpERjRzRmRVenEwTEJRUWVudS1MMlU5S2F4UERTV1VHSnRZc0I5SXl3Y0VEeF8zczhZR1MwZDJKRi1CRVFRRlVlMXNaNVVjS3JHTzBtVHN5ZHRHM3M0bXhfeVBBSmdabnlWSDF4NlUxdDlMcEZrM2VUTzdhd2VqZmJXcG9KeFdESUF0?oc=5",
+      "id": "701oyh",
+      "title": "Positive update on Mark Mitchell, who just entered the transfer portal",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV1VKOUNWQkd3elhfaG5qU2lTSTNrU2pOenNBdDhFTzZLNUVIQllEcnlHQURlcHNVNGl3YjNQbU9oLXZGM09DVm1CcElLXzVDUm96M1N3Y1I3T0Q3Zmx5cUxnTVNadmNBd1ZsMmtNWXk3Q2QxZ0NpZ1BFVXhIZFFCcXhFOTkwUXg4WXpUQkNXdzVOX09RUE1uTHlONjMwODNwWW9sVUMtRGxlNERhbUdSRWh1dGxlUQ?oc=5",
       "date": "2026-08-21T07:00:00.000Z",
       "source": "A Sea Of Blue",
       "body": null
     },
     {
-      "id": "15k5nac",
-      "title": "Kentucky judge rules in favor of Mark Mitchell, who is now free to transfer",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNGtCUzRvWjFOZ0N5bFVIS0ladUUwTUVaMVQwekk2aDN3c2xXOXlFU3VkeGhoX1RjTTV2V3ZfUHQ2UnY1d3c0MnZvdHBmUGRkc0RfZmg2VG9oazRha2xCVlVxblFTblBUd3lJaWNyeVlVVVIyZktDLTBCUXpoQmNlOXZyOXZEWHJpNEQ5V090V1FBaHAwMlFyVzlnUdIBmwFBVV95cUxPU1dKU2gxd2ZiNHVtOTc0SXdkSmxyN2VwdWswNVZILVE4c1hTdENqdFMxXzhNZUdTYTdaS1lsZnoyU2cwS0dtdFhrOVdLZGRnLTF4X0xKaS16dXdYRTFGekFZWmI3MHZkWmh6cGZOX1JRWW5wZzlvNXNMR2pjeWFQaFEzZXNNQUFDN2JIVnpPbUZ1aTdzdVhmYVVVYw?oc=5",
+      "id": "1i0opfy",
+      "title": "Mark Mitchell has been granted a TRO: What does this mean for Mark Pope and Kentucky?",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDZLUm83aS1Pc1FNVW5TRzd3WUtuNnNHWlQtQ3lFbWNaMHd4aU56WlhsaENDV3F6bW10c21RT1N4TXc1Xzh6MGZNbDItT1dFWVh0VThrMW1Ka2pTank3ekRadVNJZ3Y3cEp2UHY2N3diWUd4Vm5yQ3NyZWVwUmFISzFlemhUZw?oc=5",
       "date": "2026-08-21T07:00:00.000Z",
-      "source": "Lexington Herald Leader",
+      "source": "Yahoo Sports",
+      "body": null
+    },
+    {
+      "id": "1x6dn2r",
+      "title": "Mark Mitchell receives injunction to get a 5th season and enter the transfer portal",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSUROZjE0OWpYMjlYLUV2RmNrUk54ZHNqQi1VZkJ3c0NwQ2hTUGVIMHZ1c0ZWREdsRGR5M2VfNElzQmpERjRzRmRVenEwTEJRUWVudS1MMlU5S2F4UERTV1VHSnRZc0I5SXl3Y0VEeF8zczhZR1MwZDJKRi1CRVFRRlVlMXNaNVVjS3JHTzBtVHN5ZHRHM3M0bXhfeVBBSmdabnlWSDF4NlUxdDlMcEZrM2VUTzdhd2VqZmJXcG9KeFdESUF0?oc=5",
+      "date": "2026-08-21T07:00:00.000Z",
+      "source": "A Sea Of Blue",
       "body": null
     }
   ]
