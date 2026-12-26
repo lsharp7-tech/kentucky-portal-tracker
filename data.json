@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T22:34:12.412Z",
+  "last_updated": "2026-12-26T05:00:18.334Z",
   "targets": [],
   "news": [
     {
@@ -8,6 +8,14 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZWJFWTgxamh6dVNGa19GdFhkT05FVjNsNmFQbkNBTW96Z1pMSnNfd2hBc1Nva3dXZDZacnFIdk9EcVFYVFFDdHZiTGduY0R1ZDZOU2FmSTk4bzgxS3Z4RTBEQmlPM3dLT1NfODYwbzhTZ2RNOF9QMUtfdmc2TkIzam1waE9vM0c5SkZCREVIUm5paVVkWHJ3?oc=5",
       "date": "2026-12-25T19:03:14.000Z",
       "source": "On3",
+      "body": null
+    },
+    {
+      "id": "ggjxuw",
+      "title": "Evaluating the 5 biggest needs Kentucky Football has to address in the transfer portal",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNUhPai01U0VwN2ZNSVBIeU53XzVnRlgyX29PdUR2M0REZC1WLWFfTXhidExqWGVZN2ktamk1dlVUVE1yZkpKWjNfZHUwS3pxdGtnTjlQRDh6bHZjMlplZ3dHcWlWR1dINk9qQU16dFJBREE0bXdEOXN4VGUwNXhPQ3cwYXhaYUt5bGhTWGJUb2NjY0d3VWQw?oc=5",
+      "date": "2026-12-24T12:55:00.000Z",
+      "source": "A Sea Of Blue",
       "body": null
     },
     {
@@ -31,14 +39,6 @@
       "title": "2026-2027 Kentucky Football Offseason Tracker",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdktKNkY2eWFaME9DVWplcjdvLVNkZWx0VTk4M2dHcnI0M2w0b09SSXBUWHZQV2EtaUtPRDJnRW9pSXZXVXJZZk8yT2swZGhrWUlUcXNtUXF4U291dXFkektEenpHbEh0clVNTEFvODZJY2ZXN2lPRXpVcUFvOVBMRkZWY01yWnd2WTlXd2twSWpWX2dSN0tDa1hidklHUHIyYzNqNmVvWlRmZDZFYW9RWVlNZjNkd3RjMXZPMlQxVkU?oc=5",
       "date": "2026-12-19T19:38:00.000Z",
-      "source": "247Sports",
-      "body": null
-    },
-    {
-      "id": "1wxvh3u",
-      "title": "The Breakfast Buffet: UConn, Dedan Thomas vs. Donovan Dent, Mark Pope",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU2FZWDhQWmUyUjg5XzlleG9CQXFOTms1dHBpay1fR0RWQzRqZjA0Rkx5Mk5UeEE3THE2Q1JxWVdJQUpWX1BzU0pCNnJZZk5GOXROY2lhb1g4MmJaZE8zb01ZdUJqWndCNG1wdGNxSzZHNEtrQm9OTWtRNW5TSnFnTHZwcTZIOHJkYmllMzk0YnA1NnpnNmo2YzNreWJLS0VuaXhkOWt0NUJEYUR2Wmt6MDd3ZzhoeUtIbUotNndIOTk?oc=5",
-      "date": "2026-12-13T02:32:00.000Z",
       "source": "247Sports",
       "body": null
     },
@@ -163,6 +163,14 @@
       "body": null
     },
     {
+      "id": "f161zq",
+      "title": "Top 50 recruit Cherif Millogo commits to Kentucky: Wildcats score four-star big man with huge potential",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN090Szg0Sm43VEdZMUhHeWNEWUdqWC1EaUU0aXdmWjdGNXpuTmcydGs3SWx4Vi1PNXVDams2a19mb2xibWNGaW9ha0pDdnhQNHZPUi1nRU1nNVoyU3lnczVoVlJSd3hldGVoY0IwT3Y4VExaQnFXX3dzYml1aTgtY1RMeTZqZkhTWThIZWJfN3VDUlpkNkFyVUw0LVp4c28?oc=5",
+      "date": "2026-11-04T08:00:00.000Z",
+      "source": "247Sports",
+      "body": null
+    },
+    {
       "id": "c99iku",
       "title": "Kentucky and Mark Pope ain't scared of Unsocial Media criticism",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaG9iU2l5c2k4WEJKQmRFbmVjQThrdTZDWmNnME1XaDJ5OXY3MFVOaU4yb2JyNV9RQVg1OWhpTFVUSGV5UDNIcHNQWXczZG54TXJXQUstRUd0V0ZEam4zMDd4M09XblJpQWtEUGMtdW5IZ09USWJKRmRhMGZQYzNBNHZKR1ZPbzFac21zXy1sdw?oc=5",
@@ -256,6 +264,14 @@
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQeXVGSXhhQnZPZ2dTcGJTMUJwOWJiNlliVmZTMVhUeVU0cEZsVjFtVFZqM1pxZE1ZMzVzby0zdG5NVWhqdnZLMk03YlJYMmt6c0ZHQ3JyZk1xX1dxNUpNNzMxZEkwQXZTOEJ3TFZ6Q0FPQTB6YmhVTnEtTFV4TjVpdlR4cVlnWjBGbVNPemVHbmhMWmdDb1lXaXh0STFwY0dMZnBHTFBuUWtaWDVqVmlWdWpRaktFaTFiT3hOWHl6LURVQXFQVTdNY2JUT09aUW9lNmRBdjJFUVl2dm9kS3QxMlNIWVN5dVk3bmp2Q0dYdVE?oc=5",
       "date": "2026-09-29T07:00:00.000Z",
       "source": "The Courier-Journal",
+      "body": null
+    },
+    {
+      "id": "c7jjax",
+      "title": "Pope ‘not superstitious’ but modifying Blue-White game plans",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMHJGc0FxcjNUaW45V29kbnZqMkVmZEc1WEZLX2JWRG5DdTBCdktxT2NES2pmLVNxRWpZSU45MHpWTGpkZzZYMlBsWmo1bmg4amIxNm5HSlFYM3RmeHl0UkRhTnBObENhSjY4TEZjTGw4VVNxVWJwMU53N0RXdkxVNVp2VkpRdGYwT2tUa3psaXRyRVNsbEFuQmJyNGJOZVZqdTRJRVlkSVRjcnAweFZHQ2VfV2FsU203TldzWnRfOHU?oc=5",
+      "date": "2026-09-28T07:00:00.000Z",
+      "source": "247Sports",
       "body": null
     },
     {
@@ -379,27 +395,11 @@
       "body": null
     },
     {
-      "id": "1x6dn2r",
-      "title": "Mark Mitchell receives injunction to get a 5th season and enter the transfer portal",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSUROZjE0OWpYMjlYLUV2RmNrUk54ZHNqQi1VZkJ3c0NwQ2hTUGVIMHZ1c0ZWREdsRGR5M2VfNElzQmpERjRzRmRVenEwTEJRUWVudS1MMlU5S2F4UERTV1VHSnRZc0I5SXl3Y0VEeF8zczhZR1MwZDJKRi1CRVFRRlVlMXNaNVVjS3JHTzBtVHN5ZHRHM3M0bXhfeVBBSmdabnlWSDF4NlUxdDlMcEZrM2VUTzdhd2VqZmJXcG9KeFdESUF0?oc=5",
+      "id": "15k5nac",
+      "title": "Kentucky judge rules in favor of Mark Mitchell, who is now free to transfer",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNGtCUzRvWjFOZ0N5bFVIS0ladUUwTUVaMVQwekk2aDN3c2xXOXlFU3VkeGhoX1RjTTV2V3ZfUHQ2UnY1d3c0MnZvdHBmUGRkc0RfZmg2VG9oazRha2xCVlVxblFTblBUd3lJaWNyeVlVVVIyZktDLTBCUXpoQmNlOXZyOXZEWHJpNEQ5V090V1FBaHAwMlFyVzlnUdIBmwFBVV95cUxPU1dKU2gxd2ZiNHVtOTc0SXdkSmxyN2VwdWswNVZILVE4c1hTdENqdFMxXzhNZUdTYTdaS1lsZnoyU2cwS0dtdFhrOVdLZGRnLTF4X0xKaS16dXdYRTFGekFZWmI3MHZkWmh6cGZOX1JRWW5wZzlvNXNMR2pjeWFQaFEzZXNNQUFDN2JIVnpPbUZ1aTdzdVhmYVVVYw?oc=5",
       "date": "2026-08-21T07:00:00.000Z",
-      "source": "A Sea Of Blue",
-      "body": null
-    },
-    {
-      "id": "1i0opfy",
-      "title": "Mark Mitchell has been granted a TRO: What does this mean for Mark Pope and Kentucky?",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDZLUm83aS1Pc1FNVW5TRzd3WUtuNnNHWlQtQ3lFbWNaMHd4aU56WlhsaENDV3F6bW10c21RT1N4TXc1Xzh6MGZNbDItT1dFWVh0VThrMW1Ka2pTank3ekRadVNJZ3Y3cEp2UHY2N3diWUd4Vm5yQ3NyZWVwUmFISzFlemhUZw?oc=5",
-      "date": "2026-08-21T07:00:00.000Z",
-      "source": "Yahoo Sports",
-      "body": null
-    },
-    {
-      "id": "701oyh",
-      "title": "Positive update on Mark Mitchell, who just entered the transfer portal",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV1VKOUNWQkd3elhfaG5qU2lTSTNrU2pOenNBdDhFTzZLNUVIQllEcnlHQURlcHNVNGl3YjNQbU9oLXZGM09DVm1CcElLXzVDUm96M1N3Y1I3T0Q3Zmx5cUxnTVNadmNBd1ZsMmtNWXk3Q2QxZ0NpZ1BFVXhIZFFCcXhFOTkwUXg4WXpUQkNXdzVOX09RUE1uTHlONjMwODNwWW9sVUMtRGxlNERhbUdSRWh1dGxlUQ?oc=5",
-      "date": "2026-08-21T07:00:00.000Z",
-      "source": "A Sea Of Blue",
+      "source": "Lexington Herald Leader",
       "body": null
     }
   ]
